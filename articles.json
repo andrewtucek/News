@@ -75,5 +75,34 @@
       "en": "Original editorial illustration; not a photograph of the event.",
       "cs": "Původní redakční ilustrace; nejde o fotografii události."
     }
+  },
+  {
+    "id": "calgary-quantum-2026-12-02",
+    "date": "2026-12-02",
+    "region": 1,
+    "category": "Calgary",
+    "source": "https://calgary.tech/2026/12/01/quantized-technologies-raises-seed-funding-to-connect-quantum-computers/",
+    "en": {
+      "title": "Calgary startup raises US$5.5 million to connect quantum computers",
+      "body": [
+        "Calgary's Quantized Technologies (QTi) announced on December 1 that it had secured US$5.5 million in seed financing, led by BDC Capital's Seed Venture Fund. The company is developing infrastructure to connect quantum devices built using different technologies.",
+        "Why networking matters: Rather than relying exclusively on increasingly large individual processors, researchers are exploring ways for smaller quantum systems to cooperate. Quantum networking could eventually help distribute computing tasks, although significant engineering challenges remain.",
+        "QTi's proposed QuEDGE technology focuses on distributing quantum entanglement, a relationship between quantum systems that is important for emerging communication and computing applications. Entanglement does not, by itself, allow information to travel faster than light.",
+        "The company originated at the University of Calgary in 2020. Co-founders Jordan Smith and Daniel Oblak are working to move research towards practical applications. According to BetaKit, the financing will support recruitment, research and development, and technology validation.",
+        "For Calgary, the announcement illustrates how university research can develop into a local technology business and attract outside investment. It is a financing milestone, not evidence that a commercial quantum internet is already operational.",
+        "Additional reporting: BetaKit, https://betakit.com/quantized-technologies-raises-5-5-million-to-help-create-a-quantum-internet/"
+      ]
+    },
+    "cs": {
+      "title": "Calgarský startup získal 5,5 milionu USD na propojení kvantových počítačů",
+      "body": [
+        "Společnost Quantized Technologies (QTi) z Calgary oznámila 1. prosince získání počáteční investice ve výši 5,5 milionu amerických dolarů. Hlavním investorem je fond BDC Capital Seed Venture Fund. Firma vyvíjí infrastrukturu pro propojování kvantových zařízení využívajících různé technologie.",
+        "Proč je propojení důležité: Vedle vývoje stále větších samostatných procesorů vědci zkoumají možnosti spolupráce menších kvantových systémů. Kvantové sítě by v budoucnu mohly umožnit rozdělení výpočetních úloh mezi více zařízení. Zůstává však řada technických překážek.",
+        "Technologie QuEDGE se zaměřuje na distribuci kvantového provázání, které je důležité pro nové komunikační a výpočetní aplikace. Samotné provázání neumožňuje přenos informací rychleji než světlo.",
+        "Firma vznikla v roce 2020 na základě výzkumu University of Calgary. Spoluzakladatelé Jordan Smith a Daniel Oblak usilují o praktické využití výsledků výzkumu. Podle serveru BetaKit má investice podpořit nábor pracovníků, vývoj a ověřování technologie.",
+        "Pro Calgary jde o příklad toho, jak může univerzitní výzkum přerůst v místní technologickou firmu a přilákat investory. Získané financování je významným krokem, nikoli důkazem, že komerční kvantový internet již funguje.",
+        "Další zdroj: BetaKit, https://betakit.com/quantized-technologies-raises-5-5-million-to-help-create-a-quantum-internet/"
+      ]
+    }
   }
 ]
