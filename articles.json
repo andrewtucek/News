@@ -104,5 +104,28 @@
         "Další zdroj: BetaKit, https://betakit.com/quantized-technologies-raises-5-5-million-to-help-create-a-quantum-internet/"
       ]
     }
+  },
+  {
+    "id": "czech-cesov-2026-12-03",
+    "date": "2026-12-03",
+    "region": 2,
+    "category": "Czechia",
+    "source": "https://www.avcr.cz/cs/pro-media/tiskove-zpravy/Cesovske-valy-vydaly-sve-tajemstvi/",
+    "en": {
+      "title": "Archaeologists shed new light on an ancient Czech fortress",
+      "body": [
+        "Research at Češovské valy near Jičín has clarified the age of the extensive earthworks, the Czech Academy of Sciences announced on December 2.",
+        "The findings place the site in the context of the transition from the eighth to the ninth century. Researchers also identified two possible military camps nearby and recovered dozens of metal objects. The fortified site may have provided refuge.",
+        "The discovery helps historians understand the formative period of Czech history. The investigation was made possible through regional cooperation between the Academy and other institutions."
+      ]
+    },
+    "cs": {
+      "title": "Archeologové objasnili stáří hradiště Češovské valy",
+      "body": [
+        "Výzkum Češovských valů na Jičínsku pomohl upřesnit stáří rozsáhlého opevnění. Akademie věd ČR výsledky oznámila 2. prosince.",
+        "Poznatky zasazují památku do období přelomu osmého a devátého století. Badatelé v okolí identifikovali také dva možné vojenské tábory a nalezli desítky kovových předmětů. Hradiště mohlo sloužit jako útočiště.",
+        "Objev přispívá k poznání počátků českých dějin. Výzkum umožnila regionální spolupráce Akademie věd a dalších institucí."
+      ]
+    }
   }
 ]
