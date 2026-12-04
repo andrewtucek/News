@@ -127,5 +127,28 @@
         "Objev přispívá k poznání počátků českých dějin. Výzkum umožnila regionální spolupráce Akademie věd a dalších institucí."
       ]
     }
+  },
+  {
+    "id": "liberec-sport-grants-2026-12-04",
+    "date": "2026-12-04",
+    "region": 2,
+    "category": "Liberecký kraj",
+    "source": "https://inst.denikverejnespravy.cz/clanek.asp?id=7140728",
+    "en": {
+      "title": "Liberec Region proposes funding for 20 sports projects",
+      "body": [
+        "Twenty projects could share nearly CZK 17.5 million to improve sports facilities across the Liberec Region, according to a December 3 report in Deník veřejné správy.",
+        "Regional councillors propose distributing CZK 17,428,153 through two grant programmes. Municipalities, their organisations and nonprofit groups are among the potential recipients. The funding is intended to help improve facilities used by children, adults and sports clubs.",
+        "Local organisations do not always have sufficient resources to renovate or build facilities independently. Regional support can help address that gap. The grants are not yet final: the regional assembly is scheduled to decide on December 15."
+      ]
+    },
+    "cs": {
+      "title": "Liberecký kraj chce podpořit dvacet sportovních projektů",
+      "body": [
+        "Téměř 17,5 milionu korun by mohlo pomoci zlepšit sportovní zázemí v Libereckém kraji. Podle zprávy Deníku veřejné správy z 3. prosince se podpora týká dvaceti projektů.",
+        "Krajští radní navrhují rozdělit prostřednictvím dvou dotačních programů celkem 17 428 153 korun. Mezi možné příjemce patří obce, jejich organizace a nestátní neziskové organizace. Peníze mají přispět ke zlepšení podmínek pro sportování dětí i dospělých.",
+        "Místní organizace často nemají dostatek vlastních prostředků na modernizaci nebo výstavbu sportovišť. Krajská podpora jim může pomoci tuto překážku překonat. Dotace zatím nejsou definitivně schválené, rozhodnout o nich mají zastupitelé 15. prosince."
+      ]
+    }
   }
 ]
