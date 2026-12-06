@@ -150,5 +150,28 @@
         "Místní organizace často nemají dostatek vlastních prostředků na modernizaci nebo výstavbu sportovišť. Krajská podpora jim může pomoci tuto překážku překonat. Dotace zatím nejsou definitivně schválené, rozhodnout o nich mají zastupitelé 15. prosince."
       ]
     }
+  },
+  {
+    "id": "canada-accessible-jobs-2026-12-06",
+    "date": "2026-12-06",
+    "region": 1,
+    "category": "Canada",
+    "source": "https://www.canada.ca/en/employment-social-development/news/2026/12/new-funding-to-help-persons-with-disabilities-to-find-and-keep-good-jobs.html",
+    "en": {
+      "title": "Canada plans $400 million to expand accessible employment",
+      "body": [
+        "On December 3, Canada announced a call for projects to help people with disabilities enter and remain in employment. Approximately $400 million is planned over four years through the federal Opportunities Fund.",
+        "The programme supports vocational training, assistance with finding work and practical measures to make workplaces more accessible. It can also help employers remove barriers that prevent qualified applicants from participating fully.",
+        "Federal figures suggest that around 741,280 unemployed people with disabilities aged 25 to 64 had the potential to work in 2022. Better access to employment could therefore benefit both individuals and employers. The announcement opens a funding process; it does not mean that individual projects have already received grants."
+      ]
+    },
+    "cs": {
+      "title": "Kanada plánuje 400 milionů dolarů na dostupnější zaměstnávání",
+      "body": [
+        "Kanada 3. prosince vyhlásila výzvu k předkládání projektů, které pomohou lidem se zdravotním postižením najít a udržet zaměstnání. Prostřednictvím federálního programu Opportunities Fund plánuje během čtyř let investovat přibližně 400 milionů kanadských dolarů.",
+        "Program podporuje odborné vzdělávání, pomoc při hledání práce i praktická opatření ke zlepšení přístupnosti pracovišť. Zaměstnavatelům může pomoci odstraňovat překážky, které kvalifikovaným uchazečům brání v pracovním uplatnění.",
+        "Podle federálních údajů mělo v roce 2022 potenciál pracovat přibližně 741 280 nezaměstnaných lidí se zdravotním postižením ve věku 25 až 64 let. Lepší dostupnost zaměstnání tak může prospět jednotlivcům i zaměstnavatelům. Oznámení zahajuje dotační proces, jednotlivé projekty zatím nemají zaručené financování."
+      ]
+    }
   }
 ]
