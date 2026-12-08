@@ -196,5 +196,28 @@
         "Oba projekty ukazují, jak může místní filantropie pomáhat odstraňovat překážky zapojení do komunitního života. Dotace již byly přiděleny, jejich dlouhodobý přínos bude záviset na realizaci jednotlivých projektů."
       ]
     }
+  },
+  {
+    "id": "calgary-water-progress-2026-12-08",
+    "date": "2026-12-08",
+    "region": 1,
+    "category": "Calgary",
+    "source": "https://newsroom.calgary.ca/city-news-releases",
+    "en": {
+      "title": "Calgary moves closer to lifting water restrictions",
+      "body": [
+        "Calgary reported on December 7 that water restrictions were expected to end later this week as work on the city's feeder main progresses. The city and neighbouring communities remained within the green zone for water consumption.",
+        "Residents used 489 million litres on Saturday and 499 million litres on Sunday. Sunday's figure included 10 million litres for ongoing work on the water system. The figures follow a sustained period of conservation while crews prepare the original feeder main to return to service.",
+        "The progress is encouraging for households and businesses that have been adjusting their water use during construction. However, the city's announcement is a forecast, not confirmation that restrictions have ended. Residents should continue following municipal guidance until an official change is announced."
+      ]
+    },
+    "cs": {
+      "title": "Calgary se přibližuje ke zrušení omezení spotřeby vody",
+      "body": [
+        "Město Calgary 7. prosince oznámilo, že omezení spotřeby vody by mohla skončit ještě tento týden díky pokroku prací na hlavním vodovodním přivaděči. Spotřeba ve městě i okolních obcích nadále zůstává v zeleném pásmu.",
+        "V sobotu dosáhla spotřeba 489 milionů litrů, v neděli 499 milionů litrů. Nedělní údaj zahrnuje deset milionů litrů využitých při pokračujících pracích na vodovodní soustavě. Výsledky navazují na delší období úspor vody během příprav na obnovení provozu původního přivaděče.",
+        "Pokrok je dobrou zprávou pro domácnosti i podniky, které během stavebních prací upravily svou spotřebu. Oznámení města však zatím představuje předpoklad, nikoli potvrzení ukončení omezení. Obyvatelé by se měli řídit aktuálními pokyny radnice až do oficiální změny."
+      ]
+    }
   }
 ]
