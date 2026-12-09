@@ -219,5 +219,28 @@
         "Pokrok je dobrou zprávou pro domácnosti i podniky, které během stavebních prací upravily svou spotřebu. Oznámení města však zatím představuje předpoklad, nikoli potvrzení ukončení omezení. Obyvatelé by se měli řídit aktuálními pokyny radnice až do oficiální změny."
       ]
     }
+  },
+  {
+    "id": "czech-parasite-research-2026-12-09",
+    "date": "2026-12-09",
+    "region": 2,
+    "category": "Czechia",
+    "source": "https://www.avcr.cz/cs/veda-a-vyzkum/matematika-fyzika-a-informatika/Lidsky-strevni-parazit-objeven-u-volne-zijicich-hlodavcu-na-Papui-Nove-Guineji/",
+    "en": {
+      "title": "Czech-led research expands understanding of a tropical parasite",
+      "body": [
+        "An international team led by researchers at the Czech Academy of Sciences' Institute of Vertebrate Biology has identified human whipworm in several wild rodent species in Papua New Guinea. The Academy announced the discovery on December 7, following publication in Emerging Infectious Diseases.",
+        "The finding broadens the known host range of a parasite previously associated primarily with humans and other primates. Whipworm infection affects an estimated 500 million people worldwide, particularly where sanitation is inadequate. Infection occurs through ingestion of microscopic eggs.",
+        "Understanding which animals can harbour a parasite is an important step towards investigating its transmission. The discovery does not establish that rodents routinely transmit infections to humans, but gives researchers a new question to investigate and could inform future prevention research."
+      ]
+    },
+    "cs": {
+      "title": "Čeští vědci rozšířili poznatky o tropickém parazitovi",
+      "body": [
+        "Mezinárodní tým vedený odborníky z Ústavu biologie obratlovců AV ČR zjistil výskyt tenkohlavce lidského u několika druhů volně žijících hlodavců na Papui Nové Guineji. Akademie věd objev oznámila 7. prosince. Studie vyšla v časopise Emerging Infectious Diseases.",
+        "Výsledek rozšiřuje známý okruh hostitelů parazita, který byl dosud spojován především s lidmi a dalšími primáty. Trichurióza postihuje podle odhadů přibližně 500 milionů lidí na světě, zejména v oblastech s nedostatečnou hygienou. K nákaze dochází pozřením mikroskopických vajíček.",
+        "Poznání živočichů, kteří mohou parazita hostit, je důležitým krokem ke zkoumání jeho šíření. Objev zatím nedokazuje běžný přenos infekce z hlodavců na člověka, otevírá však nové možnosti výzkumu a může přispět k budoucímu hledání účinnější prevence."
+      ]
+    }
   }
 ]
