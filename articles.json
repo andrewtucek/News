@@ -288,5 +288,28 @@
         "Vstup je zdarma. Od středy do soboty mají být trhy otevřené od 10 do 20 hodin, v neděli do 16 hodin. Mezi nabízeným zbožím nebude chybět místní bižuterie. Výsledky sbírek zatím nejsou známy."
       ]
     }
+  },
+  {
+    "id": "canada-blind-hockey-2026-12-12",
+    "date": "2026-12-12",
+    "region": 1,
+    "category": "Canada",
+    "source": "https://www.canada.ca/en/canadian-heritage/news/2026/12/secretary-of-state-van-koeverden-announces-funding-for-blind-hockey-through-partnership-between-hockey-canada-and-canadian-blind-hockey.html",
+    "en": {
+      "title": "Canada invests $100,000 in more accessible hockey",
+      "body": [
+        "Canadians with visual impairments will have more opportunities to take up hockey following a federal funding announcement in Toronto on December 11. Hockey Canada and Canadian Blind Hockey will work together to expand access to the sport with $100,000 in support.",
+        "The money will help provide introductory sessions, regular community activities and opportunities for athletes to develop their skills at camps and competitions. It will also support specialist equipment, including audible pucks that allow players to follow the game by sound.",
+        "The partnership connects recreational participation with opportunities to compete nationally. Canadian Blind Hockey is a registered charity serving children and adults. The announcement confirms funding, while the eventual reach of the expanded programmes remains to be seen."
+      ]
+    },
+    "cs": {
+      "title": "Kanada investuje 100 tisíc dolarů do dostupnějšího hokeje",
+      "body": [
+        "Kanaďané se zrakovým postižením získají více příležitostí věnovat se hokeji. Federální vláda 11. prosince v Torontu oznámila podporu ve výši 100 tisíc kanadských dolarů. Na rozšíření dostupnosti tohoto sportu budou spolupracovat organizace Hockey Canada a Canadian Blind Hockey.",
+        "Peníze pomohou zajistit úvodní lekce, pravidelné komunitní aktivity i rozvoj sportovních dovedností prostřednictvím soustředění a soutěží. Podpora se týká také speciálního vybavení, například zvukových puků, díky nimž mohou hráči sledovat dění na ledě sluchem.",
+        "Spolupráce propojuje rekreační sport s možností účasti v celostátních soutěžích. Canadian Blind Hockey je registrovaná charitativní organizace pomáhající dětem i dospělým. Financování bylo oznámeno, skutečný rozsah nových aktivit ukáže až jejich realizace."
+      ]
+    }
   }
 ]
