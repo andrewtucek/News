@@ -311,5 +311,28 @@
         "Spolupráce propojuje rekreační sport s možností účasti v celostátních soutěžích. Canadian Blind Hockey je registrovaná charitativní organizace pomáhající dětem i dospělým. Financování bylo oznámeno, skutečný rozsah nových aktivit ukáže až jejich realizace."
       ]
     }
+  },
+  {
+    "id": "calgary-snow-angels-2026-12-14",
+    "date": "2026-12-14",
+    "region": 1,
+    "category": "calgary",
+    "source": "https://newsroom.calgary.ca/snow-angels-program-highlights-calgarys-community-spirit/",
+    "en": {
+      "title": "Calgary celebrates neighbours who clear snow for others",
+      "body": [
+        "Calgary renewed its call for neighbours to help each other through winter on December 9. The city's Snow Angels campaign recognizes volunteers who clear sidewalks for residents who struggle to do so themselves, including seniors and people with limited mobility.",
+        "Residents can help by taking responsibility for a neighbouring sidewalk throughout the snowy season. Keeping pedestrian routes clear can make everyday journeys safer and help people remain independent, especially after heavy snowfall.",
+        "People who receive assistance can thank their volunteers with a certificate downloaded from the city website or request a mailed certificate through 311. The municipality does not operate a residential snow-clearing service through this initiative; its purpose is to encourage and recognize voluntary neighbourhood assistance."
+      ]
+    },
+    "cs": {
+      "title": "Calgary oceňuje sousedy, kteří pomáhají s odklízením sněhu",
+      "body": [
+        "Calgary 9. prosince připomnělo obyvatelům možnost vzájemné pomoci během zimy. Městská iniciativa Snow Angels oceňuje dobrovolníky, kteří odklízejí sníh z chodníků sousedům, pro něž je tato práce obtížná, například seniorům nebo lidem s omezenou pohyblivostí.",
+        "Zájemci mohou pravidelně uklízet chodník u sousedního domu po celou zimní sezonu. Schůdné chodníky přispívají k bezpečnějšímu pohybu pěších a pomáhají obyvatelům zachovat samostatnost i po vydatném sněžení.",
+        "Lidé mohou dobrovolníkům poděkovat prostřednictvím diplomu dostupného na webu města nebo požádat o jeho zaslání prostřednictvím služby 311. Radnice v rámci této iniciativy sama nezajišťuje odklízení sněhu u obytných domů. Smyslem programu je podpora a ocenění dobrovolné sousedské pomoci."
+      ]
+    }
   }
 ]
