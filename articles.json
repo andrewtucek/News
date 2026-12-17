@@ -357,5 +357,28 @@
         "Applications are scheduled to be accepted electronically from January 15 to 29, 2027. Decisions on individual grants are expected in March. The announcement concerns planned support rather than funds already distributed."
       ]
     }
+  },
+  {
+    "id": "jablonec-reintegration-2026-12-17",
+    "date": "2026-12-17",
+    "region": 2,
+    "category": "jablonecko",
+    "source": "https://www.irozhlas.cz/zpravy-domov/vanocni-trhy-v-jablonci-chysta-13-veznu-prace-jim-pomaha-pripravit-se-na-zivot_2612160700_aln",
+    "en": {
+      "title": "Jablonec market preparations support prison reintegration",
+      "body": [
+        "Thirteen people serving sentences at Rýnovice prison helped prepare Jablonec nad Nisou's Christmas market, Czech Radio reported on December 16. Their assignment involved assembling 25 stalls.",
+        "The recurring partnership helps the event organiser with a demanding setup while giving selected participants experience working outside prison. Prison staff explained that participants must meet their obligations and follow their rehabilitation programmes.",
+        "The initiative illustrates how practical community work can form part of preparation for release. The market itself runs until December 20."
+      ]
+    },
+    "cs": {
+      "title": "Příprava jabloneckých trhů pomáhá odsouzeným s návratem do společnosti",
+      "body": [
+        "Třináct odsouzených z věznice v Rýnovicích pomáhalo s přípravou vánočních trhů v Jablonci nad Nisou. Podle reportáže Českého rozhlasu ze 16. prosince měli na starosti montáž 25 stánků.",
+        "Pravidelná spolupráce usnadňuje organizátorům náročné přípravy a vybraným odsouzeným umožňuje získat pracovní zkušenosti mimo věznici. Podmínkou účasti je mimo jiné plnění povinností a stanoveného programu zacházení.",
+        "Praktická práce pro místní komunitu tak může být součástí přípravy na návrat do běžného života. Samotné trhy potrvají do 20. prosince."
+      ]
+    }
   }
 ]
