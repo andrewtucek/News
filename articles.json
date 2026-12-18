@@ -380,5 +380,28 @@
         "Praktická práce pro místní komunitu tak může být součástí přípravy na návrat do běžného života. Samotné trhy potrvají do 20. prosince."
       ]
     }
+  },
+  {
+    "id": "canada-rescue-boats-2026-12-18",
+    "date": "2026-12-18",
+    "region": 1,
+    "category": "Canada",
+    "source": "https://www.canada.ca/en/news/advanced-news-search/news-results.html?_=1701894500198&amp=&idx=10",
+    "en": {
+      "title": "Canada awards $65.9 million contract for domestically built rescue boats",
+      "body": [
+        "On December 17, the federal government announced a $65.9 million contract with Zodiac Hurricane Technologies of Delta, British Columbia, for mission and rescue boats for the future River-class fleet.",
+        "The vessels are to be manufactured in Canada, with an emphasis on Canadian-sourced aluminum. The procurement is intended to support skilled employment and domestic suppliers.",
+        "The contract represents an opportunity for Canadian manufacturing and maritime expertise. It is an award for future production, rather than confirmation that the boats have already been delivered."
+      ]
+    },
+    "cs": {
+      "title": "Kanada zadala zakázku za 65,9 milionu dolarů na domácí výrobu záchranných člunů",
+      "body": [
+        "Federální vláda 17. prosince oznámila uzavření smlouvy za 65,9 milionu kanadských dolarů se společností Zodiac Hurricane Technologies z města Delta v Britské Kolumbii. Zakázka zahrnuje služební a záchranné čluny pro budoucí flotilu třídy River.",
+        "Plavidla mají vzniknout v Kanadě s důrazem na využití hliníku z domácích zdrojů. Zakázka má podpořit kvalifikovaná pracovní místa a kanadské dodavatele.",
+        "Jde o příležitost pro domácí průmysl a námořní technické obory. Oznámení potvrzuje zadání zakázky, nikoli dokončení či dodání člunů."
+      ]
+    }
   }
 ]
