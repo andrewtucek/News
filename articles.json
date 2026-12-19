@@ -403,5 +403,28 @@
         "Jde o příležitost pro domácí průmysl a námořní technické obory. Oznámení potvrzuje zadání zakázky, nikoli dokončení či dodání člunů."
       ]
     }
+  },
+  {
+    "id": "alberta-childcare-2026-12-19",
+    "date": "2026-12-19",
+    "region": 1,
+    "category": "Alberta",
+    "source": "https://livewirecalgary.com/2026/12/17/alberta-extends-15-a-day-childcare-funding-until-spring-2028/",
+    "en": {
+      "title": "Alberta extends affordable childcare agreement to 2028",
+      "body": [
+        "Families in Alberta will have another year of support for affordable childcare following an agreement announced on December 17. LiveWire Calgary reports that the extension will maintain the $15 daily childcare cap into March 2028.",
+        "The federal funding package amounts to nearly $2 billion, including approximately $1.2 billion for the additional year and another $750 million. Provincial plans also include support for early childhood educators’ wages, eligible childcare operators and preschool funding.",
+        "The extension gives families and providers more time to plan their budgets. Affordable childcare can help parents remain in employment or pursue education. A longer-term agreement beyond the extension is still under discussion."
+      ]
+    },
+    "cs": {
+      "title": "Alberta prodlužuje podporu dostupné péče o děti do roku 2028",
+      "body": [
+        "Rodiny v Albertě získají další rok podpory dostupné péče o děti díky dohodě oznámené 17. prosince. Podle serveru LiveWire Calgary bude prodloužení platnosti dohody znamenat zachování denního poplatku ve výši 15 dolarů až do března 2028.",
+        "Federální financování dosahuje téměř dvou miliard kanadských dolarů. Přibližně 1,2 miliardy připadá na další rok a dalších 750 milionů tvoří doplňkové prostředky. Provincie plánuje podpořit také mzdy pracovníků v předškolní péči, oprávněné provozovatele zařízení a financování předškolních programů.",
+        "Prodloužení poskytuje rodinám i provozovatelům větší jistotu při plánování rozpočtu. Dostupná péče může rodičům usnadnit zaměstnání či studium. O dlouhodobější dohodě se nadále jedná."
+      ]
+    }
   }
 ]
