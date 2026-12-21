@@ -449,5 +449,28 @@
         "Rozvoj klubu seniorů ukazuje, jak může dlouhodobá dobrovolnická práce vytvářet příležitosti k setkávání starších obyvatel a jejich zapojení do společenského života."
       ]
     }
+  },
+  {
+    "id": "czech-lumina-2026-12-21",
+    "date": "2026-12-21",
+    "region": 2,
+    "category": "czechia",
+    "source": "https://www.avcr.cz/cs/pro-verejnost/aktuality/Az-20-milionu-korun-na-vlastni-tym-00001.-Akademie-ved-spousti-program-Lumina/",
+    "en": {
+      "title": "Czech Academy of Sciences opens new funding route for emerging research leaders",
+      "body": [
+        "The Czech Academy of Sciences announced on December 16 that its Lumina programme will offer promising early-career researchers up to CZK 20 million over five years starting in 2027. The funding is intended to help them establish independent research groups at the academy's institutes.",
+        "The programme builds on an earlier award and introduces greater flexibility in budgets and working arrangements. Up to six research activities are expected to receive support annually.",
+        "For researchers ready to lead their own teams, this creates an opportunity to develop ambitious projects within Czech scientific institutions. The funding ceiling is not a guaranteed award; the programme is designed to support selected applicants."
+      ]
+    },
+    "cs": {
+      "title": "Akademie věd nabídne začínajícím vedoucím týmů až 20 milionů korun",
+      "body": [
+        "Akademie věd ČR 16. prosince představila program Lumina, který od roku 2027 nabídne perspektivním vědcům na začátku kariéry až 20 milionů korun během pěti let. Podpora jim má umožnit založit vlastní výzkumné skupiny na pracovištích akademie.",
+        "Program navazuje na předchozí prémii a přináší pružnější možnosti nastavení rozpočtu a pracovních úvazků. Každoročně by mohlo získat podporu až šest výzkumných aktivit.",
+        "Pro vědce připravené vést vlastní tým jde o příležitost rozvíjet samostatné projekty v českých výzkumných institucích. Uvedená částka představuje horní hranici podpory, nikoli automaticky přiznanou dotaci."
+      ]
+    }
   }
 ]
