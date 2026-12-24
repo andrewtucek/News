@@ -518,5 +518,26 @@
         "Magistrát počítá s využitím investičního a kontokorentního úvěru v celkové výši 470 milionů korun. Rozsáhlé investice tak představují nejen příležitost ke zlepšení veřejných služeb, ale také významnou zátěž pro městské finance. Uvedené částky se týkají plánovaných investic, nikoli již dokončených staveb."
       ]
     }
+  },
+  {
+    "id": "canada-emergency-support-2026-12-24",
+    "date": "2026-12-24",
+    "region": 1,
+    "category": "Canada",
+    "source": "https://www.canada.ca/en/public-safety-canada/news/2026/12/government-of-canada-invests-in-new-support-for-canadian-communities-during-emergencies-and-natural-disasters.html",
+    "en": {
+      "title": "Canada invests over $3 million in emergency response capacity",
+      "body": [
+        "On December 18, Public Safety Canada announced more than $3 million in funding for The Salvation Army through the Humanitarian Workforce Program. The investment is intended to strengthen the organisation’s capacity to support communities during emergencies and natural disasters.",
+        "The announcement was made in Kelowna, British Columbia. As communities face increasingly complex emergencies, preparedness and the ability to mobilise assistance are important parts of reducing disruption and helping residents recover. The funding is a capacity-building commitment rather than a report of completed work."
+      ]
+    },
+    "cs": {
+      "title": "Kanada investuje přes tři miliony dolarů do pomoci při katastrofách",
+      "body": [
+        "Kanadské ministerstvo veřejné bezpečnosti oznámilo 18. prosince finanční podporu přesahující tři miliony kanadských dolarů pro Armádu spásy. Prostředky z programu Humanitarian Workforce Program mají posílit schopnost organizace pomáhat komunitám při mimořádných událostech a přírodních katastrofách.",
+        "Oznámení zaznělo ve městě Kelowna v Britské Kolumbii. Připravenost a schopnost rychle zajistit pomoc jsou důležité pro obyvatele zasažených oblastí i jejich následný návrat k běžnému životu. Jde o oznámenou finanční podporu rozvoje kapacit, nikoli o již dokončené práce."
+      ]
+    }
   }
 ]
