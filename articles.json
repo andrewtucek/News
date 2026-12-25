@@ -539,5 +539,28 @@
         "Oznámení zaznělo ve městě Kelowna v Britské Kolumbii. Připravenost a schopnost rychle zajistit pomoc jsou důležité pro obyvatele zasažených oblastí i jejich následný návrat k běžnému životu. Jde o oznámenou finanční podporu rozvoje kapacit, nikoli o již dokončené práce."
       ]
     }
+  },
+  {
+    "id": "alberta-slave-lake-doctor-2026-12-25",
+    "date": "2026-12-25",
+    "region": 1,
+    "category": "Alberta",
+    "source": "https://www.albertahealthservices.ca/news/Page20105.aspx",
+    "en": {
+      "title": "Slave Lake welcomes a new family physician",
+      "body": [
+        "Alberta Health Services reported on December 23 that Dr. Edward Djang has joined the healthcare team in Slave Lake. He began practising on November 23, seeing patients at the local family care clinic and working in the emergency department.",
+        "His clinical interests include care for older adults and palliative medicine. He will also care for patients in acute and long-term care settings. His arrival strengthens the local medical team and adds another physician able to work across several services.",
+        "For rural communities, recruiting family doctors is an important part of maintaining access to healthcare close to home."
+      ]
+    },
+    "cs": {
+      "title": "Slave Lake přivítalo nového praktického lékaře",
+      "body": [
+        "Zdravotnická organizace Alberta Health Services 23. prosince oznámila, že tým ve městě Slave Lake posílil lékař Edward Djang. Od 23. listopadu přijímá pacienty v místní ordinaci praktického lékařství a slouží také na pohotovosti.",
+        "Mezi jeho odborné zájmy patří péče o seniory a paliativní medicína. Bude se rovněž věnovat pacientům v akutní a dlouhodobé péči. Jeho příchod posiluje místní zdravotnický tým a rozšiřuje jeho personální možnosti.",
+        "Získávání praktických lékařů je pro menší města důležitým krokem k zachování dostupnosti zdravotní péče v blízkosti bydliště pacientů."
+      ]
+    }
   }
 ]
