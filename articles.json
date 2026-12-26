@@ -562,5 +562,28 @@
         "Získávání praktických lékařů je pro menší města důležitým krokem k zachování dostupnosti zdravotní péče v blízkosti bydliště pacientů."
       ]
     }
+  },
+  {
+    "id": "calgary-pet-charity-power-2026-12-26",
+    "date": "2026-12-26",
+    "region": 1,
+    "category": "Calgary",
+    "source": "https://calgary.citynews.ca/2026/12/24/parachutes-for-pets-gets-10k-holiday-boost-as-calgary-company-covers-annual-power-bill/",
+    "en": {
+      "title": "Calgary pet charity receives a year of electricity support",
+      "body": [
+        "Calgary nonprofit Parachutes for Pets received a welcome financial boost just before Christmas. CityNews reported on December 24 that energy retailer Sponsor Energy had donated $1,750 and pledged to cover the charity’s electricity costs for a full year. The company estimates the electricity support is worth more than $10,000.",
+        "The organization helps vulnerable Calgary residents care for their pets. The contribution comes at a difficult time: the charity reported losing approximately $600,000 in provincial funding, equivalent to about three quarters of its annual operating budget.",
+        "The pledge offers relief from one recurring operating expense, although it does not resolve the broader funding shortfall. Sponsor Energy hopes its contribution will encourage further community support."
+      ]
+    },
+    "cs": {
+      "title": "Calgarská organizace pomáhající zvířatům získala elektřinu na celý rok",
+      "body": [
+        "Nezisková organizace Parachutes for Pets v Calgary získala těsně před Vánocemi významnou finanční pomoc. Podle zprávy CityNews z 24. prosince jí dodavatel energií Sponsor Energy věnoval 1 750 kanadských dolarů a zavázal se hradit její náklady na elektřinu po celý rok. Hodnotu této podpory firma odhaduje na více než deset tisíc dolarů.",
+        "Organizace pomáhá obyvatelům Calgary v obtížné životní situaci s péčí o jejich domácí zvířata. Podpora přichází v době, kdy podle vlastního vyjádření přišla přibližně o 600 tisíc dolarů z provinčního rozpočtu, tedy asi tři čtvrtiny ročního provozního rozpočtu.",
+        "Příspěvek pomůže pokrýt jeden z pravidelných provozních výdajů, neřeší však celý finanční výpadek. Dodavatel energií doufá, že jeho iniciativa povzbudí další dárce."
+      ]
+    }
   }
 ]
