@@ -585,5 +585,28 @@
         "Příspěvek pomůže pokrýt jeden z pravidelných provozních výdajů, neřeší však celý finanční výpadek. Dodavatel energií doufá, že jeho iniciativa povzbudí další dárce."
       ]
     }
+  },
+  {
+    "id": "czech-economic-confidence-2026-12-27",
+    "date": "2026-12-27",
+    "region": 2,
+    "category": "czechia",
+    "source": "https://csu.gov.cz/docs/107532/3e494af2-d00c-d5e8-420b-5481327c4b15/ckpr122326_komentar.pdf",
+    "en": {
+      "title": "Czech business confidence improves at year-end",
+      "body": [
+        "The Czech Statistical Office reported on December 23 that overall economic confidence rose by 1.9 points in December to 102.1. Business confidence increased by 2.4 points to 101.8, providing an encouraging signal at the end of the year.",
+        "Industry recorded a particularly notable improvement, with its confidence indicator rising five points to 102.5. Manufacturers reported better assessments of demand and production expectations. The share of businesses reporting weak overall demand declined for a third consecutive month.",
+        "The picture is not uniformly positive: consumer confidence fell by 0.8 points to 103.7. These survey indicators measure sentiment rather than actual output, so the improvement is not a guarantee of future growth."
+      ]
+    },
+    "cs": {
+      "title": "Důvěra českých podnikatelů se na konci roku zlepšila",
+      "body": [
+        "Český statistický úřad 23. prosince oznámil, že celková důvěra v ekonomiku se v prosinci zvýšila o 1,9 bodu na 102,1. Důvěra podnikatelů vzrostla o 2,4 bodu na 101,8, což představuje povzbudivý signál na konci roku.",
+        "Výrazné zlepšení zaznamenal průmysl, kde indikátor důvěry stoupl o pět bodů na 102,5. Podniky příznivěji hodnotily poptávku i očekávanou výrobu. Podíl podnikatelů hodnotících současnou celkovou poptávku negativně klesl již třetí měsíc v řadě.",
+        "Vývoj ovšem není jednoznačný: důvěra spotřebitelů se snížila o 0,8 bodu na 103,7. Průzkum zachycuje náladu podnikatelů a domácností, nikoli skutečný objem výroby. Lepší očekávání proto sama o sobě nezaručují budoucí hospodářský růst."
+      ]
+    }
   }
 ]
