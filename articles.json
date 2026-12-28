@@ -608,5 +608,28 @@
         "Vývoj ovšem není jednoznačný: důvěra spotřebitelů se snížila o 0,8 bodu na 103,7. Průzkum zachycuje náladu podnikatelů a domácností, nikoli skutečný objem výroby. Lepší očekávání proto sama o sobě nezaručují budoucí hospodářský růst."
       ]
     }
+  },
+  {
+    "id": "liberec-paramedics-2026-12-28",
+    "date": "2026-12-28",
+    "region": 2,
+    "category": "Liberecký kraj",
+    "source": "https://pkr.kraj-lbc.cz/pkr/aktuality/?displayed_date__month=12&displayed_date__year=2026",
+    "cs": {
+      "title": "Liberecký kraj ocenil práci zdravotnických záchranářů",
+      "body": [
+        "Dne 22. prosince se v liberecké kavárně Pošta setkaly přibližně tři desítky zaměstnanců krajské zdravotnické záchranné služby. Ředitel Luděk Kramář jim poděkoval za práci v uplynulém roce.",
+        "Čtyři pracovníci získali ocenění za mimořádné zásluhy a další zaměstnanec za příkladnou záchranu života mimo službu. Tradiční setkání připomíná význam práce zdravotníků i mimo běžnou pracovní dobu.",
+        "O události informoval krajský portál krizového řízení."
+      ]
+    },
+    "en": {
+      "title": "Liberec Region recognizes emergency medical staff",
+      "body": [
+        "Around thirty employees of the regional emergency medical service gathered at Liberec's Pošta café on December 22. Director Luděk Kramář thanked them for their work over the past year.",
+        "Four employees received recognition for exceptional service, while another was honoured for exemplary action in saving a life while off duty. The annual gathering highlights the contribution of emergency medical professionals both during and outside their regular shifts.",
+        "The regional crisis management portal reported the event."
+      ]
+    }
   }
 ]
