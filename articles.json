@@ -631,5 +631,27 @@
         "The regional crisis management portal reported the event."
       ]
     }
+  },
+  {
+    "id": "jablonec-food-aid-2026-12-29",
+    "date": "2026-12-29",
+    "region": 2,
+    "source": "https://www.impuls.cz/zpravy/regiony/liberecky-kraj/jablonec-nad-nisou-potravinova-banka/",
+    "cs": {
+      "title": "Jablonec prodlouží spolupráci s potravinovou bankou",
+      "body": [
+        "Jablonec nad Nisou bude další dva roky spolupracovat s Potravinovou bankou Libereckého kraje. Podle zprávy z 25. prosince schválila rada města memorandum, které upravuje poskytování potravinové pomoci lidem v obtížné životní situaci.",
+        "Pracovníci městského oddělení sociální péče budou vyhledávat potřebné obyvatele a zprostředkovávat kontakt s bankou. Ta zajistí dodávky balíčků podle předem dohodnutých podmínek. Pomoc je určena například samoživitelům, lidem se zdravotním postižením a rodinám ve finanční tísni.",
+        "Spolupráce funguje od roku 2022. Potravinová banka získává z obchodů potraviny, které následně kontroluje, třídí a předává potřebným přímo nebo prostřednictvím partnerských organizací. Pokračování programu pomáhá zachovat dostupnost základních potravin a současně omezovat plýtvání."
+      ]
+    },
+    "en": {
+      "title": "Jablonec extends food bank partnership",
+      "body": [
+        "Jablonec nad Nisou will continue working with the Liberec Region Food Bank for another two years. According to a report published on December 25, the city council approved an agreement governing food assistance for residents facing difficult circumstances.",
+        "Municipal social workers will identify people who could benefit from assistance and connect them with the food bank. The organization will arrange food parcel deliveries under agreed conditions. Potential recipients include single parents, people with disabilities and families experiencing financial hardship.",
+        "The partnership has operated since 2022. The food bank collects food from retailers, checks and sorts it, and distributes it directly or through partner organizations. Continuing the program helps maintain access to essential food while reducing waste."
+      ]
+    }
   }
 ]
