@@ -676,5 +676,28 @@
         "Výkon mladého útočníka ukazuje, že kanadský hokej má dalšího nadějného hráče. Vítězství bylo povzbuzením pro tým, který usiluje o první titul od roku 2023. O konečném výsledku šampionátu však ještě nebylo rozhodnuto."
       ]
     }
+  },
+  {
+    "id": "czech-parental-allowance-2027-01-02",
+    "date": "2027-01-02",
+    "region": 2,
+    "category": "Czechia",
+    "source": "https://www.idnes.cz/zpravy/domaci/startuje-rok-2027-vraci-se-eet-konci-klecove-chovy-vlada-chysta-dalsi-velke-zmeny.A261231_224212_domaci_remy",
+    "en": {
+      "title": "Czechia increases parental allowance for newborns",
+      "body": [
+        "Families welcoming a child from January 1, 2027, are eligible for a higher parental allowance in Czechia. The total rises from CZK 350,000 to CZK 400,000, an increase of CZK 50,000. For multiple births, the amount rises from CZK 700,000 to CZK 800,000.",
+        "The change is part of legislation taking effect at the beginning of the year. The allowance is a total benefit rather than a monthly payment of that amount. Families can draw it gradually, and the new rules also allow part of the benefit to be accessed before the expected birth.",
+        "The increase provides additional financial support during the early years of raising children. It applies to the new eligible cohort, rather than automatically increasing every existing parental allowance."
+      ]
+    },
+    "cs": {
+      "title": "Česko zvyšuje rodičovský příspěvek pro nově narozené děti",
+      "body": [
+        "Rodiny, kterým se narodí dítě od 1. ledna 2027, mají nárok na vyšší rodičovský příspěvek. Celková částka se zvyšuje z 350 tisíc na 400 tisíc korun, tedy o 50 tisíc korun. U vícerčat se podpora zvyšuje ze 700 tisíc na 800 tisíc korun.",
+        "Změna je součástí legislativních úprav účinných od začátku nového roku. Nejde o měsíční dávku v uvedené výši, ale o celkovou částku, kterou mohou rodiny postupně čerpat. Nová pravidla umožňují také čerpání části příspěvku před očekávaným porodem.",
+        "Navýšení představuje dodatečnou finanční podporu v prvních letech péče o dítě. Vztahuje se na nově oprávněné rodiny, nikoli automaticky na všechny dosavadní příjemce rodičovského příspěvku."
+      ]
+    }
   }
 ]
